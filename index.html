@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Raksha Bandhan Quiz ❤️ | For Kuhu</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= QUIZ CONTAINER ================= -->
+    <div class="quiz-container">
+
+        <!-- HEADER -->
+        <div class="quiz-header">
+            <div class="rakhi-icon">🎀</div>
+
+            <h1>Raksha Bandhan Quiz ❤️</h1>
+
+            <p>
+                Specially made for my little sister
+                <strong>Kuhu</strong> 🥰
+            </p>
+        </div>
+
+
+        <!-- START SCREEN -->
+        <div id="start-screen" class="screen">
+
+            <div class="sister-emoji">👧🏻💖</div>
+
+            <h2>Hey Kuhu! 😄</h2>
+
+            <p>
+                Let's see how well you know your
+                <b>Bhaiya</b> and our cute bond! 🫶
+            </p>
+
+            <div class="quiz-info">
+                <div>
+                    <span>📝</span>
+                    <b>30+</b>
+                    <small>Questions</small>
+                </div>
+
+                <div>
+                    <span>❤️</span>
+                    <b>Fun</b>
+                    <small>Quiz</small>
+                </div>
+
+                <div>
+                    <span>🏆</span>
+                    <b>Score</b>
+                    <small>Challenge</small>
+                </div>
+            </div>
+
+            <button id="start-btn" class="main-btn">
+                Start Quiz 🚀
+            </button>
+
+        </div>
+
+
+        <!-- QUIZ SCREEN -->
+        <div id="quiz-screen" class="screen hidden">
+
+            <!-- TOP INFO -->
+            <div class="quiz-top">
+
+                <span id="question-number">
+                    Question 1 / 30
+                </span>
+
+                <span id="score">
+                    Score: 0 ❤️
+                </span>
+
+            </div>
+
+
+            <!-- PROGRESS BAR -->
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+
+            <!-- QUESTION -->
+            <div class="question-box">
+
+                <div class="question-emoji">
+                    🤔
+                </div>
+
+                <h2 id="question">
+                    Question will appear here
+                </h2>
+
+            </div>
+
+
+            <!-- ANSWERS -->
+            <div id="answer-buttons" class="answer-buttons">
+
+                <button class="answer-btn">
+                    Answer 1
+                </button>
+
+                <button class="answer-btn">
+                    Answer 2
+                </button>
+
+                <button class="answer-btn">
+                    Answer 3
+                </button>
+
+                <button class="answer-btn">
+                    Answer 4
+                </button>
+
+            </div>
+
+
+            <!-- FEEDBACK -->
+            <div id="feedback" class="feedback hidden">
+                <span id="feedback-icon">❤️</span>
+                <span id="feedback-text"></span>
+            </div>
+
+
+            <!-- NEXT BUTTON -->
+            <button id="next-btn" class="main-btn next-btn hidden">
+                Next Question ➜
+            </button>
+
+        </div>
+
+
+        <!-- ================= RESULT SCREEN ================= -->
+        <div id="result-screen" class="screen hidden">
+
+            <div class="result-animation">
+                🎉🎀❤️🎀🎉
+            </div>
+
+            <h2>Quiz Completed! 🥳</h2>
+
+            <p class="result-name">
+                Well played, Kuhu! 💖
+            </p>
+
+
+            <!-- SCORE CIRCLE -->
+            <div class="score-circle">
+
+                <span id="final-score">
+                    0
+                </span>
+
+                <small>
+                    / 30
+                </small>
+
+            </div>
+
+
+            <h3 id="result-title">
+                Amazing! 🏆
+            </h3>
+
+            <p id="result-message">
+                You are the best little sister! ❤️
+            </p>
+
+
+            <!-- RAKHI MESSAGE -->
+            <div class="special-message">
+
+                <span>💌</span>
+
+                <p>
+                    Dear Kuhu,
+                    <br><br>
+
+                    You are not just my little sister,
+                    you are my tiny partner in crime,
+                    my cute troublemaker and one of
+                    the most special people in my life. 🥰
+                    <br><br>
+
+                    No matter how much we fight,
+                    you'll always be my little sister. ❤️
+                    <br><br>
+
+                    <b>Happy Raksha Bandhan, Kuhu! 🎀</b>
+                </p>
+
+            </div>
+
+
+            <!-- RESTART -->
+            <button id="restart-btn" class="main-btn">
+                Play Again 🔄
+            </button>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <div class="quiz-footer">
+
+            <p>
+                Made with ❤️ by Bhaiya
+                <br>
+                For my little sister Kuhu 🎀
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
